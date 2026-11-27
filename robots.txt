@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Alan adı belirlendiğinde ekleyin:
+# Sitemap: https://ALAN-ADI/sitemap.xml
